@@ -18,7 +18,7 @@ The app collects the following information:
 All data is encrypted in transit. We don't share data with third parties (ad and analytics platforms are not considered as third parties).
 
 ### User accounts
-Pixel Network is a social community for pixel artists. Pixel Diffusion requires users to create an account in Pixel Network. User accounts are created automatically after users perform sign-in on a platform (Google, App Store). Users can request account deletion inside the app or by contacting [hippogames.dev@gmail.com](mailto:hippogames.dev@gmail.com).
+Pixel Network is a social community for pixel artists. Pixel Diffusion requires users to create an account in Pixel Network. User accounts are created automatically after users perform sign-in on a platform (Google, Apple). Users can request account deletion inside the app or by contacting [hippogames.dev@gmail.com](mailto:hippogames.dev@gmail.com).
 
 ### AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
