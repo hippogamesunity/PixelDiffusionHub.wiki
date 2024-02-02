@@ -1,4 +1,4 @@
-This User Agreement regulates the relationship between "us" ("Hippo Games", the developer of "Pixel Studio") and app "users".
+This User Agreement regulates the relationship between "us" ("Hippo Games", the developer of "Pixel Diffusion") and app "users".
 
 ### Common
 "Pixel Diffusion" is an app for pixel art images generation with AI (Artificial Intelligence) using text prompts. We made "Pixel Diffusion" for personal and commercial use. The app provides in-app purchases, subscriptions and contains ads. The app can display extra content (promotional and marketing materials).
