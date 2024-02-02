@@ -27,5 +27,5 @@ Pixel Network is a social community for pixel artists. Pixel Diffusion requires 
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". AI-generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified). AI-generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
 
-### Disclaimer
+### Reporting AI-generated content
 We are not responsible for images created by AI, although we are responsible for moderating such content. User can report inappropriate images by pressing the report button inside the app or by contacting [hippogames.dev@gmail.com](mailto:hippogames.dev@gmail.com).
