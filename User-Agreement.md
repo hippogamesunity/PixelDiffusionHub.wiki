@@ -20,12 +20,12 @@ All data is encrypted in transit. We don't share data with third parties (ad and
 ### User accounts
 Pixel Network is a social community for pixel artists. Pixel Diffusion requires users to create an account in Pixel Network. User accounts are created automatically after users perform sign-in on a platform (Google, Apple). Users can request account deletion inside the app or by contacting [hippogames.dev@gmail.com](mailto:hippogames.dev@gmail.com).
 
+### User-generated content
+"User-generated content" is any kind of content created by users. The app doesn't allow users to create and share "User-generated content".
+
 ### AI-generated content
 "AI-generated content" is any kind of content created by AI (Artificial Intelligence), no matter if and how it was modified by users.
 AI-generated content is not considered "user-generated". AI-generated content made in Pixel Diffusion does not belong to users (no matter if and how it was modified). AI-generated content made in Pixel Diffusion is allowed for personal and commercial use with attribution ("Made in Pixel Diffusion").
-
-### User-generated content
-The app doesn't allow users to create and share "User-generated content".
 
 ### Disclaimer
 We are not responsible for images created by AI, although we are responsible for moderating such content.
