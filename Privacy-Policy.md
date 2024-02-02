@@ -13,6 +13,9 @@ Information collected for analytics:
 - Crash logs
 - User actions
 
+### How we transfer
+All user information is encrypted in transit.
+
 ### What we share
 We don't share any infortation to 3rd parties (ad and analytic services are not considered as 3rd parties).
 
