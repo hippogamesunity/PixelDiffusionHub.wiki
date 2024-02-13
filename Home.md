@@ -1,7 +1,7 @@
 Welcome to the **Pixel Diffusion Hub**!
 
 ### How to use the app
-1. To start using `Pixel Diffusion`, you need to sign in (a new account in `Pixel Network` with a starting balance will be created automatically for new users)
+1. Press `Sign in` to start using `Pixel Diffusion` (a new account in `Pixel Network` with a starting balance will be created automatically for new users)
 2. Enter your prompt and press ▶ to generate pixel art
 3. Adjust generated pixel art by with `Quantize colors` and `Applying palette`
 4. Save or share the result
