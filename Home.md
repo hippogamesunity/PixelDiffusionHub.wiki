@@ -3,7 +3,7 @@ Welcome to the **Pixel Diffusion Hub**!
 ### How to use the app
 1. Press `Sign in` to start using `Pixel Diffusion` (a new account in `Pixel Network` with a starting balance will be created automatically for new users)
 2. Enter your prompt and press ▶ to generate pixel art
-3. Adjust generated pixel art by with `Quantize colors` and `Applying palette`
+3. Adjust generated pixel art with `Quantize colors` and `Applying palette`
 4. Save or share the result
 
 * Press `Prev` and `Next` buttons to move in history
