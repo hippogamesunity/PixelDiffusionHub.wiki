@@ -21,4 +21,5 @@ AI image generation is very GPU-intensive but also requires some IO and CPU perf
 
 ### Support
 * Join our [Discord](https://discord.gg/r7fatCqM3H) server
+* Report bug in [Issues](https://github.com/hippogamesunity/PixelDiffusionHub/issues)
 * Email hippogames.dev@gmail.com for any questions
