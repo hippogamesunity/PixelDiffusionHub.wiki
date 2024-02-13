@@ -4,7 +4,7 @@ Welcome to the **Pixel Diffusion Hub**!
 1. Press `Sign in` to start using `Pixel Diffusion` (a new account in `Pixel Network` with a starting balance will be created automatically for new users)
 2. Enter your prompt and press ▶ to generate pixel art
 3. Adjust generated pixel art with `Quantize colors` and `Apply palette`
-4. Save or share the result
+4. `Save` or `Share` the result
 
 * Press `Prev` and `Next` buttons to move in history
 * Press `Restore` button to discard your adjustments
